@@ -1,6 +1,4 @@
 This is a simple tictactoe game  
-Steps for creation   
-
 
 
 
